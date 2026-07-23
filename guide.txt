@@ -4,3 +4,6 @@ Link: https://www.kaggle.com/datasets/ravirajbabasomane/amazon-reviews-2023?reso
 Link2:
 
 https://www.kaggle.com/datasets/rogate16/amazon-reviews-2018-full-dataset
+
+
+chatgpt chat link: https://chatgpt.com/c/6a619043-8c34-83ea-a9f6-669d20997554
