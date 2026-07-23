@@ -1,1 +1,6 @@
 Link: https://www.kaggle.com/datasets/ravirajbabasomane/amazon-reviews-2023?resource=download
+
+
+Link2:
+
+https://www.kaggle.com/datasets/rogate16/amazon-reviews-2018-full-dataset
